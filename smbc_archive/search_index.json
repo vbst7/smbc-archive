@@ -1,5 +1,17 @@
 [
     {
+        "id": "shared",
+        "title": "Shared",
+        "date": "2026-12-07",
+        "source_url": "https://www.smbc-comics.com/comic/shared",
+        "lines": [
+            "SHARED NEED BRINGSPEOPLE TOGETHER.PEOPLE TOGETHERCREATE TECHNOLOGY.LACK OF TECHNOLOGYCREATES NEED.TECHNOLOGYELIMINATES NEED.LACK OF SOCIETYELIMINATES TECHNOLOGY.(YOUAREHERE)LACK OF SHARED NEEDELIMINATES SOCIETY.PATREON.COM/ZACHWEINERSMITHSMBC-COMICS.COM",
+            "orth",
+            "The weird thing is when you can't tell if the left column is just a VR simulation or not.",
+            "SMBC 6-panel Comic update. All 6 panels are connected by arrows, with stick figures illustrating a concept in each panel. The first shows \"shared need brings people together.\" The arrow then goes to \"people together create technology,\" which points down to \"technology eliminates need,\" Which points to \"lack of shared need eliminates society,\" which points to \"lack of society eliminates technology,\" that points to \"lack of technology creates needs,\" and finally the arrow returns to the first panel, \"shared need brings people together.\""
+        ]
+    },
+    {
         "id": "ego",
         "title": "Ego",
         "date": "2026-12-06",
