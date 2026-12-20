@@ -1,5 +1,17 @@
 [
     {
+        "id": "fact",
+        "title": "Fact",
+        "date": "2026-12-20",
+        "source_url": "https://www.smbc-comics.com/comic/fact",
+        "lines": [
+            "BAM/ I JUST TOTALLY FACT-CHECKEDMY UNCLE ON FACEBOOK.AH, YOU MEAN YOUSISYPHFACT-CHECKED HIM.I created a conjugation for actions that are pointless.",
+            "UH OH, LOOKS LIKE YOU'RESISYPHFURIOUS AT ME.",
+            "One must imagine the Guy on Facebook happy.",
+            "1-panel SMBC comic update. A man sitting in front a computer says \"bam! I just totally fact-checked my uncle on facebook.\" A woman behind him corrects him: \"ah, you mean you sisyphfact-checked him.\" The caption below the comic reads \"I created a conjugation for actions that are pointless.\""
+        ]
+    },
+    {
         "id": "below-2",
         "title": "Below",
         "date": "2026-12-19",
